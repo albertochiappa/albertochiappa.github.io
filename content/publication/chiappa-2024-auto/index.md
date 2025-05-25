@@ -9,7 +9,7 @@ date: '2024-12-18'
 publishDate: '2024-12-18T08:19:59.421040Z'
 publication_types:
 - manuscript
-publication: preprint
+publication: KDD 2025
 
 abstract: Online advertising has become one of the most successful business models of the internet era. Impression opportunities are typically allocated through real-time auctions, where advertisers bid to secure advertisement slots. Deciding the best bid for an impression opportunity
     is challenging, due to the stochastic nature of user behavior and the variability of advertisement traffic over time.
@@ -20,7 +20,7 @@ abstract: Online advertising has become one of the most successful business mode
 summary: OIL combines operations reserach techniques and imitation learning to train an auto-bidding agent for leal-time auctions.
 
 tags:
-- Preprint
+- KDD
 - Reinforcement Learning
 - Imitation Learning
 - Autonomous Agents
