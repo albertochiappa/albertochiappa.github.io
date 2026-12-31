@@ -7,6 +7,10 @@ authors:
 - Abigail Ingster
 - Alexandre Pouget
 - Alexander Mathis
+author_notes:
+- 'Equal contribution'
+- 'Equal contribution'
+- 'Equal contribution'
 date: '2024-11-19'
 publishDate: '2024-11-16T17:37:15.285779Z'
 publication_types:

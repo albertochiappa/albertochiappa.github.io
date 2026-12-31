@@ -3,3 +3,8 @@ img.avatar {
     height: auto; /* Maintain aspect ratio */
     border-radius: 50%; /* For circular images, optional */
 }
+
+#talks a.aspect-video,
+a.mb-5 img[src*="/event/"] {
+    display: none;
+}

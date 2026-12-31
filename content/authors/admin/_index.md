@@ -47,15 +47,15 @@ profiles:
     url: https://orcid.org/0009-0001-2764-6552
 
 interests:
+  - Robotics
   - Artificial Intelligence
   - Computational Neuroscience
-  - Autonomous Agents
 
 education:
   - area: PhD Computational Neuroscience
     institution: EPFL
     date_start: 2021-01-01
-    date_end: 
+    date_end: 2025-05-23
     summary: 
       # Thesis on _Why LLMs are awesome_. Supervised by [Prof Joe Smith](https://example.com). Presented papers at 5 IEEE conferences with the contributions being published in 2 Springer journals.
     # button:
@@ -93,6 +93,14 @@ education:
       - Probability Theory
       - Numerical Analysis
 work:
+  - position: Flexion - Research engineer
+    company_name: Flexion Robotics
+    company_url: ''
+    company_logo: ''
+    date_start: 2025-07-07
+    date_end:
+    summary: |
+
   - position: Sony - Research intern
     company_name: Sony
     company_url: ''
@@ -126,18 +134,18 @@ work:
 skills:
   - name: Technical Skills
     items:
+      - name: Robotics
+        description: ''
+        percent: 100
+        icon: robot
       - name: Python
         description: ''
         percent: 100
         icon: code-bracket
-      - name: Data Science
-        description: ''
-        percent: 100
-        icon: chart-bar
       - name: Reinforcement Learning
         description: ''
         percent: 100
-        icon: robot
+        icon: chart-bar
   - name: Hobbies
     color: '#eeac02'
     color_border: '#f0bf23'
@@ -163,13 +171,20 @@ languages:
   - name: French
     percent: 50
   - name: German
-    percent: 20
+    percent: 40
 
 # Awards.
 #   Add/remove as many awards below as you like.
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: Brain Mind Institute Best Thesis Prize 2025
+    url: https://www.epfl.ch/education/phd/edne-neuroscience/edne-awards-laureates/
+    date: '2026-01-21'
+    awarder: Brain Mind Institute, EPFL
+    icon: bmi
+    summary: |
+      Awarded for my PhD thesis, "Musculoskeletal motor control with reinforcement learning", supervised by Alexander Mathis.
   - title: Auto-Bidding in Large-Scale Auctions
     url: https://tianchi.aliyun.com/specials/promotion/neurips2024_alimama#/
     date: '2023-11-20'
@@ -214,7 +229,7 @@ awards:
 
 ## About Me
 
-Hi, I am a researcher in embodied AI. I have completed a PhD in Computational Neuroscience at EPFL, supervised by [Prof. Alexander Mathis](https://mathislab.org). Previously I interned at
-[Sony](https://www.sony.com/ja/SonyInfo/research/) in Tokyo and led the [Schindler EPFL Lab](https://regis.schindler.com/en/epfl-lab.html)
+Hi, I am a researcher in embodied AI. I work as research engineer at [Flexion](https://flexion.ai) in Zurich, where I combine human data and reinforcement learning to train control policies for humanoid robots. I completed a PhD in Computational Neuroscience at EPFL ([Brain Mind Institute best thesis prize 2025](https://www.epfl.ch/education/phd/edne-neuroscience/edne-awards-laureates/)), in the group of [Prof. Alexander Mathis](https://mathislab.org). During that time I also interned at
+[Sony](https://www.sony.com/ja/SonyInfo/research/) in Tokyo, while earlier I led the [Schindler EPFL Lab](https://regis.schindler.com/en/epfl-lab.html)
 in Lausanne for two years. I hold a MSc in [Computational Science and Engineering (CSE)](https://www.epfl.ch/education/master/programs/computational-science-and-engineering/) from [EPFL](https://www.epfl.ch/en/) and a MSc and a BSc from the
 [Polytechnic Univeristy of Milan (POLIMI)](https://www.polimi.it/en) in [Mathematical Engineering](https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mathematical-engineering-1).

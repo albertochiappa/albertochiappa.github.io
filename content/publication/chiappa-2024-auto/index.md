@@ -5,11 +5,12 @@ authors:
 - Briti Gangopadhyay
 - Zhao Wang
 - Shingo Takamatsu
-date: '2024-12-18'
+date: '2025-08-03'
 publishDate: '2024-12-18T08:19:59.421040Z'
 publication_types:
-- manuscript
-publication: KDD 2025
+- paper-conference
+publication: In *Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2*
+publication_short: In *KDD 2025*
 
 abstract: Online advertising has become one of the most successful business models of the internet era. Impression opportunities are typically allocated through real-time auctions, where advertisers bid to secure advertisement slots. Deciding the best bid for an impression opportunity
     is challenging, due to the stochastic nature of user behavior and the variability of advertisement traffic over time.
@@ -27,8 +28,8 @@ tags:
   
 featured: true
 
-url_pdf: 'https://arxiv.org/pdf/2412.11434'
-url_code: ''
+url_pdf: 'https://dl.acm.org/doi/pdf/10.1145/3711896.3736850'
+url_code: 'https://github.com/sony/oil'
 url_dataset: ''
 url_poster: ''
 url_project: ''
@@ -37,6 +38,6 @@ url_source: ''
 url_video: ''
 
 links:
-- name: arXiv
-  url: https://arxiv.org/abs/2412.11434
+- name: KDD
+  url: https://dl.acm.org/doi/10.1145/3711896.3736850
 ---
