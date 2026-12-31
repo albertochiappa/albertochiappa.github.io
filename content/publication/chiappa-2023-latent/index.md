@@ -39,7 +39,7 @@ tags:
   - NeurIPS
   - Reinforcement Learning
   - Exploration
-  - Musckuloskeletal Simulation
+  - Musculoskeletal Simulation
   - Motor Control
 
 # Display this page in the Featured widget?

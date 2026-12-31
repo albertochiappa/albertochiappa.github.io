@@ -36,7 +36,7 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        My research goal is to develop embodied artificial intelligence capable of **human-level motor control**. The focus of my PhD has been on training agents which can control realistic models of the human body. We can learn a great deal about how the brain controls our body, when we can study an artificial agent able to locomote and to dexterously manipulate objects. I am currently applying these learnings to **humanoid robotics**. In the past, I have developed **autonomous agents for advertisement bidding** and **traffic optimization** algorithms using reinforcement rearning.
+        My research goal is to develop embodied artificial intelligence capable of **human-level motor control**. My PhD focused on training agents that can control realistic models of the human body. We can learn a great deal about how the brain controls our body, when we can study an artificial agent able to locomote and to dexterously manipulate objects. I am currently applying these learnings to **humanoid robotics**. In the past, I have developed **autonomous agents for advertisement bidding** and **traffic optimization** algorithms using reinforcement learning.
     design:
       columns: '1'
   - block: collection

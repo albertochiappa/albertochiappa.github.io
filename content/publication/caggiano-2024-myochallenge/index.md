@@ -1,5 +1,5 @@
 ---
-title: 'Myochallenge 2023: Towards human-level dexterity and agility'
+title: 'MyoChallenge 2023: Towards human-level dexterity and agility'
 authors:
 - Vittorio Caggiano
 - Guillaume Durandau

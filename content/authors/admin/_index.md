@@ -20,18 +20,19 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: PhD Student
+role: Research Engineer
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: EPFL
-    url: https://epfl.ch/
+  - name: Flexion
+    url: https://flexion.ai/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:alberto.chiappa@epfl.ch'
+    # Turned into the mail address by layouts/partials/hooks/head-end/email-link.html
+    url: '#email'
     label: E-mail Me
   - icon: brands/x
     url: https://x.com/chiappa_alberto
@@ -187,7 +188,7 @@ awards:
       Awarded for my PhD thesis, "Musculoskeletal motor control with reinforcement learning", supervised by Alexander Mathis.
   - title: Auto-Bidding in Large-Scale Auctions
     url: https://tianchi.aliyun.com/specials/promotion/neurips2024_alimama#/
-    date: '2023-11-20'
+    date: '2024-11-20'
     awarder: NeurIPS 2024 & Alibaba
     icon: alibaba
     summary: |
@@ -205,7 +206,7 @@ awards:
     awarder: NeurIPS 2022
     icon: myosuite
     summary: |
-      Winner to the first edition of the MyoChallenge, together with Pablo Tano, Nisheet Patel, Alexandre Pouget and Alexander Mathis
+      Winner of the first edition of the MyoChallenge, together with Pablo Tano, Nisheet Patel, Alexandre Pouget and Alexander Mathis
 
 # - title: Blockchain Fundamentals
   #   url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
@@ -229,7 +230,7 @@ awards:
 
 ## About Me
 
-Hi, I am a researcher in embodied AI. I work as research engineer at [Flexion](https://flexion.ai) in Zurich, where I combine human data and reinforcement learning to train control policies for humanoid robots. I completed a PhD in Computational Neuroscience at EPFL ([Brain Mind Institute best thesis prize 2025](https://www.epfl.ch/education/phd/edne-neuroscience/edne-awards-laureates/)), in the group of [Prof. Alexander Mathis](https://mathislab.org). During that time I also interned at
+Hi, I am a researcher in embodied AI. I work as a research engineer at [Flexion](https://flexion.ai) in Zurich, where I combine human data and reinforcement learning to train control policies for humanoid robots. I completed a PhD in Computational Neuroscience at EPFL ([Brain Mind Institute best thesis prize 2025](https://www.epfl.ch/education/phd/edne-neuroscience/edne-awards-laureates/)), in the group of [Prof. Alexander Mathis](https://mathislab.org). During that time I also interned at
 [Sony](https://www.sony.com/ja/SonyInfo/research/) in Tokyo, while earlier I led the [Schindler EPFL Lab](https://regis.schindler.com/en/epfl-lab.html)
-in Lausanne for two years. I hold a MSc in [Computational Science and Engineering (CSE)](https://www.epfl.ch/education/master/programs/computational-science-and-engineering/) from [EPFL](https://www.epfl.ch/en/) and a MSc and a BSc from the
-[Polytechnic Univeristy of Milan (POLIMI)](https://www.polimi.it/en) in [Mathematical Engineering](https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mathematical-engineering-1).
+in Lausanne for two years. I hold an MSc in [Computational Science and Engineering (CSE)](https://www.epfl.ch/education/master/programs/computational-science-and-engineering/) from [EPFL](https://www.epfl.ch/en/) and an MSc and a BSc from the
+[Polytechnic University of Milan (POLIMI)](https://www.polimi.it/en) in [Mathematical Engineering](https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mathematical-engineering-1).

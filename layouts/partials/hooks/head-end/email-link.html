@@ -1,0 +1,9 @@
+{{/* Keeps the mail address out of the HTML: links to #email get it when hovered, focused or tapped. */}}
+<script>
+  ["pointerover", "focusin"].forEach((type) =>
+    document.addEventListener(type, (event) => {
+      const link = event.target.closest('a[href$="#email"]');
+      if (link) link.href = "mailto:" + atob("YWxiZXJ0b0BmbGV4aW9uLmFp");
+    })
+  );
+</script>

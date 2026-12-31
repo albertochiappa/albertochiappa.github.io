@@ -1,5 +1,5 @@
 ---
-title: Heuristic p-Adaptivity for the Discontinous Galerkin Method
+title: Heuristic p-Adaptivity for the Discontinuous Galerkin Method
 authors:
 - admin
 - Riccardo Peli

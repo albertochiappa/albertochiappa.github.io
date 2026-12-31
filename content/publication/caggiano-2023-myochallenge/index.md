@@ -4,7 +4,7 @@ title: 'MyoChallenge 2022: Learning contact-rich manipulation using a musculoske
 authors:
 - Vittorio Caggiano
 - Guillaume Durandau
-- Huwawei Wang
+- Huawei Wang
 - admin
 - Alexander Mathis
 - Pablo Tano

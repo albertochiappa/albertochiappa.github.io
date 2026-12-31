@@ -18,7 +18,7 @@ abstract: Online advertising has become one of the most successful business mode
     This oracle solution serves as a training target for a student network which bids having access only to real-time information, a method we term Oracle Imitation Learning (OIL).
     Through numerical experiments, we demonstrate that OIL achieves superior performance compared to both online and offline reinforcement learning algorithms, offering improved sample efficiency. Notably, OIL shifts the complexity of training auto-bidding agents from crafting sophisticated learning algorithms to solving a nonlinear constrained optimization problem efficiently.
 
-summary: OIL combines operations reserach techniques and imitation learning to train an auto-bidding agent for leal-time auctions.
+summary: OIL combines operations research techniques and imitation learning to train an auto-bidding agent for real-time auctions.
 
 tags:
 - KDD

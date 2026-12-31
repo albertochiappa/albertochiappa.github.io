@@ -2,7 +2,7 @@
 title: Auto-bidding for second-price auctions via Oracle Imitation Learning (OIL)
 
 event: NeurIPS 2024 - Competition Track Workshops
-event_url: https://nips.cc/virtual/2023/events/competition
+event_url: https://nips.cc/virtual/2024/events/competition
 
 location: Vancouver - Zoom
 # address:
