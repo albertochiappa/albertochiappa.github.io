@@ -67,7 +67,7 @@ education:
     date_start: 2015-09-01
     date_end: 2018-07-31
     summary: |
-      GPA: 5.56/6.0
+      GPA: 5.65/6.0
 
       Courses included:
       - Machine Learning

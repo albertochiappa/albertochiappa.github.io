@@ -2,8 +2,8 @@
 title: Closed-loop imitation learning reveals muscle-centric and latent-goal codes in primate sensorimotor cortex
 authors:
   - Alessandro Marin Vargas
-  - admin
   - Adriana Perez Rotondo
+  - admin
   - Mackenzie W. Mathis
   - Alexander Mathis
 date: '2026-02-03'
